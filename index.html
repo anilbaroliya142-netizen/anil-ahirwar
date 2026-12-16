@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anil Ahirwar — College Student Profile</title>
+  <meta name="description" content="Complete College Student Profile of Anil Ahirwar — B.Tech CSE (3rd Semester), Bansal Institute of Technology, Bhopal | Enrollment No. 0112CS251032." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Top Navigation / Action Bar -->
+  <header class="topbar no-print">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <span class="brand-badge" id="brandInitials">AA</span>
+        <div class="brand-text">
+          <span class="brand-title">Student Profile</span>
+          <span class="brand-sub font-mono" id="topbarEnroll">0112CS251032</span>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button type="button" class="btn btn-ghost" id="syncGithubBtn" title="Refresh GitHub details">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/>
+            <path d="M3 3v5h5"/>
+            <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"/>
+            <path d="M16 16h5v5"/>
+          </svg>
+          <span>Sync GitHub</span>
+        </button>
+
+        <button type="button" class="btn btn-ghost" id="printBtn" title="Print or save as PDF">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 6 2 18 2 18 9"/>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+            <rect x="6" y="14" width="12" height="8"/>
+          </svg>
+          <span>Print / PDF</span>
+        </button>
+
+        <button type="button" class="btn btn-primary" id="openEditBtn">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 20h9"/>
+            <path d="M16.5 3.5a2.121 2.121 0 1 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/>
+          </svg>
+          <span>Edit Details</span>
+        </button>
+
+        <button type="button" class="btn btn-icon" id="themeToggleBtn" aria-label="Toggle light or dark theme" title="Toggle Theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Hero Identity Banner -->
+    <section class="card hero-card" aria-labelledby="studentName">
+      <div class="hero-banner" aria-hidden="true"></div>
+
+      <div class="hero-body">
+        <div class="avatar-wrap">
+          <div class="avatar" id="avatarContainer">
+            <span class="avatar-initials" id="avatarInitials">AA</span>
+            <img id="avatarImg" src="assets/profile-photo.jpg" alt="Profile photo of Anil Ahirwar" />
+          </div>
+          <span class="status-pill">
+            <span class="status-dot"></span>
+            <span id="heroSemesterBadge">3rd Semester</span>
+          </span>
+        </div>
+
+        <div class="hero-info">
+          <div class="hero-title-row">
+            <div class="hero-identity">
+              <h1 id="studentName">Anil Ahirwar</h1>
+              <p class="hero-headline" id="heroHeadline">B.Tech, Computer Science Engineering | 3rd Semester</p>
+
+              <div class="bio-box" id="bioBox">
+                <p class="bio-line" id="bioLine1">CSE Student | Aspiring Software Developer 🚀</p>
+                <p class="bio-line bio-focus" id="bioLine2">Java | DSA | Backend Development</p>
+                <p class="bio-line bio-motto" id="bioLine3">Learning, Building &amp; Growing 💻</p>
+              </div>
+            </div>
+            <div class="hero-cta no-print">
+              <a id="heroGithubBtn" class="btn btn-secondary" href="https://github.com/anilbaroliya142-netizen" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true">
+                  <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
+                </svg>
+                <span>GitHub</span>
+              </a>
+              <a id="heroEmailBtn" class="btn btn-ghost" href="mailto:anilbaroliya142@gmail.com">Email</a>
+              <button type="button" class="btn btn-ghost" id="copySummaryBtn">Copy Summary</button>
+            </div>
+          </div>
+
+          <div class="meta-chips">
+            <span class="meta-chip">
+              <span class="chip-label">Enroll No.</span>
+              <strong class="font-mono" id="chipEnroll">0112CS251032</strong>
+            </span>
+            <span class="meta-chip">
+              <span class="chip-label">Institute</span>
+              <strong id="chipCollege">Bansal Institute of Technology, Bhopal</strong>
+            </span>
+            <span class="meta-chip">
+              <span class="chip-label">Batch</span>
+              <strong class="font-mono" id="chipBatch">2025–2029</strong>
+            </span>
+            <span class="meta-chip">
+              <span class="chip-label">CGPA</span>
+              <strong class="font-mono" id="chipCgpa">6.82 / 10</strong>
+            </span>
+            <span class="meta-chip">
+              <span class="chip-label">Email</span>
+              <a class="chip-link" id="chipEmail" href="mailto:anilbaroliya142@gmail.com">anilbaroliya142@gmail.com</a>
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Profile Grid -->
+    <div class="profile-grid">
+      <!-- Left Column: Academic, Education History, Contact -->
+      <div class="col-stack">
+        <!-- Academic Information -->
+        <section class="card section-card" aria-labelledby="academicHeading">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <svg class="section-svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+              <h2 id="academicHeading">College Details</h2>
+            </div>
+            <button type="button" class="link-btn no-print" data-edit-trigger="academic">Edit</button>
+          </div>
+
+          <dl class="detail-list">
+            <div class="detail-row">
+              <dt>Full Name</dt>
+              <dd id="detailName">Anil Ahirwar</dd>
+            </div>
+            <div class="detail-row">
+              <dt>Enrollment No.</dt>
+              <dd class="font-mono" id="detailEnroll">0112CS251032</dd>
+            </div>
+            <div class="detail-row">
+              <dt>Degree / Branch</dt>
+              <dd id="detailBranch">B.Tech – Computer Science Engineering</dd>
+            </div>
+            <div class="detail-row">
+              <dt>College</dt>
+              <dd id="detailCollege">Bansal Institute of Technology, Bhopal</dd>
+            </div>
+            <div class="detail-row">
+              <dt>Academic Batch</dt>
+              <dd class="font-mono" id="detailBatch">2025–2029</dd>
+            </div>
+            <div class="detail-row">
+              <dt>Current Semester</dt>
+              <dd id="detailSemester">3rd Semester</dd>
+            </div>
+            <div class="detail-row">
+              <dt>CGPA</dt>
+              <dd class="font-mono" id="detailCgpa">6.82 / 10</dd>
+            </div>
+          </dl>
+        </section>
+
+        <!-- Complete Education Timeline -->
+        <section class="card section-card" aria-labelledby="educationHeading">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <svg class="section-svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+              <h2 id="educationHeading">Education</h2>
+            </div>
+            <button type="button" class="link-btn no-print" data-edit-trigger="education">Edit</button>
+          </div>
+
+          <div class="timeline" id="educationTimeline"></div>
+        </section>
+
+        <!-- Contact & Social Links -->
+        <section class="card section-card" aria-labelledby="contactHeading">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <svg class="section-svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <h2 id="contactHeading">Contact &amp; Links</h2>
+            </div>
+            <button type="button" class="link-btn no-print" data-edit-trigger="contact">Edit</button>
+          </div>
+
+          <ul class="contact-list" id="contactList">
+            <li>
+              <span class="contact-label">Phone</span>
+              <span id="contactPhone" class="contact-value font-mono">+91-8251039198</span>
+            </li>
+            <li>
+              <span class="contact-label">Email</span>
+              <span id="contactEmail" class="contact-value">anilbaroliya142@gmail.com</span>
+            </li>
+            <li>
+              <span class="contact-label">GitHub</span>
+              <a id="contactGithubLink" href="https://github.com/anilbaroliya142-netizen" target="_blank" rel="noopener noreferrer" class="contact-value font-mono">
+                github.com/anilbaroliya142-netizen
+              </a>
+            </li>
+            <li>
+              <span class="contact-label">LinkedIn</span>
+              <span id="contactLinkedin" class="contact-value muted-placeholder">To be added</span>
+            </li>
+          </ul>
+        </section>
+      </div>
+
+      <!-- Right Column: Career Objective, Skills & Strengths, Projects, Certifications, GitHub -->
+      <div class="col-stack">
+        <!-- Career Objective & Learning Focus -->
+        <section class="card section-card" aria-labelledby="aboutHeading">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <svg class="section-svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+              <h2 id="aboutHeading">Career Objective</h2>
+            </div>
+            <button type="button" class="link-btn no-print" data-edit-trigger="about">Edit</button>
+          </div>
+
+          <p class="about-text" id="aboutText"></p>
+
+          <div class="focus-grid">
+            <div class="focus-item">
+              <span class="focus-badge">01</span>
+              <div>
+                <h3>Java Programming</h3>
+                <p>Basics, Arrays, Strings, Sorting &amp; Object-Oriented Programming (learning).</p>
+              </div>
+            </div>
+            <div class="focus-item">
+              <span class="focus-badge">02</span>
+              <div>
+                <h3>DSA &amp; Problem Solving</h3>
+                <p>Strengthening algorithmic thinking and core problem-solving skills.</p>
+              </div>
+            </div>
+            <div class="focus-item">
+              <span class="focus-badge">03</span>
+              <div>
+                <h3>Backend Development</h3>
+                <p>Building web-based backend logic with Java HTTP server &amp; frontend integration.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Technical Skills & Key Strengths -->
+        <section class="card section-card" aria-labelledby="skillsHeading">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <svg class="section-svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              <h2 id="skillsHeading">Technical Skills &amp; Strengths</h2>
+            </div>
+            <button type="button" class="link-btn no-print" data-edit-trigger="skills">Edit</button>
+          </div>
+
+          <div class="skills-categories" id="skillsCategories"></div>
+
+          <div class="strengths-block">
+            <h3 class="sub-heading">Key Strengths</h3>
+            <div class="strengths-wrap" id="strengthsList"></div>
+          </div>
+        </section>
+
+        <!-- Projects -->
+        <section class="card section-card" aria-labelledby="projectsHeading">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <svg class="section-svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+              <h2 id="projectsHeading">Projects</h2>
+            </div>
+            <button type="button" class="link-btn no-print" id="quickAddProjectBtn">+ Add Project</button>
+          </div>
+
+          <div class="projects-list" id="projectsList"></div>
+        </section>
+
+        <!-- Certifications & Activities -->
+        <section class="card section-card" aria-labelledby="certHeading">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <svg class="section-svg" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></svg>
+              <h2 id="certHeading">Certifications &amp; Activities</h2>
+            </div>
+            <button type="button" class="link-btn no-print" data-edit-trigger="certs">Edit</button>
+          </div>
+
+          <ul class="cert-list" id="certList"></ul>
+        </section>
+
+        <!-- GitHub Activity & Repositories -->
+        <section class="card section-card" aria-labelledby="githubHeading">
+          <div class="section-header">
+            <div class="section-title-wrap">
+              <svg class="section-svg" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              <h2 id="githubHeading">GitHub Profile &amp; Repositories</h2>
+            </div>
+            <a id="githubHeaderLink" href="https://github.com/anilbaroliya142-netizen" target="_blank" rel="noopener noreferrer" class="link-btn">
+              @anilbaroliya142-netizen ↗
+            </a>
+          </div>
+
+          <div class="github-stats" id="githubStats">
+            <div class="stat-box">
+              <span class="stat-value" id="ghReposCount">—</span>
+              <span class="stat-label">Public Repos</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value" id="ghFollowersCount">—</span>
+              <span class="stat-label">Followers</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-value" id="ghFollowingCount">—</span>
+              <span class="stat-label">Following</span>
+            </div>
+          </div>
+
+          <p class="github-status-msg" id="githubStatusMsg">Loading public GitHub repositories…</p>
+          <div class="repo-grid" id="repoGrid"></div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer container">
+    <p>
+      College Student Profile — <strong id="footerName">Anil Ahirwar</strong> (<span class="font-mono" id="footerEnroll">0112CS251032</span>) ·
+      <span id="footerCollege">Bansal Institute of Technology, Bhopal</span>
+    </p>
+  </footer>
+
+  <!-- Edit Profile Modal -->
+  <div class="modal-backdrop no-print" id="editModalBackdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="editModalTitle">
+      <div class="modal-header">
+        <div>
+          <h2 id="editModalTitle">Edit Student Profile</h2>
+          <p class="modal-subtitle">Update your personal, academic, contact, skills, projects, and certifications.</p>
+        </div>
+        <button type="button" class="btn btn-icon" id="closeEditBtn" aria-label="Close modal">✕</button>
+      </div>
+
+      <form id="editProfileForm" class="modal-body">
+        <div class="form-section">
+          <h3>Identity &amp; Bio</h3>
+          <div class="form-grid">
+            <label class="field">
+              <span>Full Name</span>
+              <input type="text" name="name" required />
+            </label>
+            <label class="field">
+              <span>Enrollment Number</span>
+              <input type="text" name="enrollment" required />
+            </label>
+            <label class="field">
+              <span>Headline</span>
+              <input type="text" name="headline" required />
+            </label>
+            <label class="field">
+              <span>GitHub Username</span>
+              <input type="text" name="githubId" required />
+            </label>
+            <label class="field field-full">
+              <span>Bio Line 1</span>
+              <input type="text" name="bioLine1" />
+            </label>
+            <label class="field field-full">
+              <span>Bio Line 2</span>
+              <input type="text" name="bioLine2" />
+            </label>
+            <label class="field field-full">
+              <span>Bio Line 3</span>
+              <input type="text" name="bioLine3" />
+            </label>
+            <label class="field field-full">
+              <span>Career Objective</span>
+              <textarea name="about" rows="3"></textarea>
+            </label>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <h3>College &amp; Contact Details</h3>
+          <div class="form-grid">
+            <label class="field">
+              <span>Degree / Branch</span>
+              <input type="text" name="branch" required />
+            </label>
+            <label class="field">
+              <span>College / Institute</span>
+              <input type="text" name="college" />
+            </label>
+            <label class="field">
+              <span>Academic Batch</span>
+              <input type="text" name="batch" />
+            </label>
+            <label class="field">
+              <span>Current Semester</span>
+              <input type="text" name="semester" required />
+            </label>
+            <label class="field">
+              <span>CGPA</span>
+              <input type="text" name="cgpa" />
+            </label>
+            <label class="field">
+              <span>Phone Number</span>
+              <input type="tel" name="phone" />
+            </label>
+            <label class="field">
+              <span>Email Address</span>
+              <input type="email" name="email" />
+            </label>
+            <label class="field">
+              <span>LinkedIn Profile URL</span>
+              <input type="url" name="linkedin" placeholder="https://linkedin.com/in/..." />
+            </label>
+            <label class="field field-full">
+              <span>Profile Photo (Optional Upload to replace current photo)</span>
+              <input type="file" id="photoFileInput" accept="image/*" />
+            </label>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <h3>Schooling Details (Class XII &amp; Class X)</h3>
+          <div class="form-grid">
+            <label class="field field-full">
+              <span>Class XII School &amp; Board</span>
+              <input type="text" name="class12School" />
+            </label>
+            <label class="field">
+              <span>Class XII Year &amp; Percentage</span>
+              <input type="text" name="class12Meta" />
+            </label>
+            <label class="field">
+              <span>Class X Year &amp; Percentage</span>
+              <input type="text" name="class10Meta" />
+            </label>
+            <label class="field field-full">
+              <span>Class X School &amp; Board</span>
+              <input type="text" name="class10School" />
+            </label>
+          </div>
+        </div>
+
+        <div class="form-section">
+          <h3>Skills, Strengths &amp; Certifications</h3>
+          <div class="form-grid">
+            <label class="field">
+              <span>Programming Languages (comma-separated)</span>
+              <input type="text" name="skillsProgramming" />
+            </label>
+            <label class="field">
+              <span>Java Topics (comma-separated)</span>
+              <input type="text" name="skillsJavaTopics" />
+            </label>
+            <label class="field">
+              <span>Web &amp; Backend Focus (comma-separated)</span>
+              <input type="text" name="skillsWeb" />
+            </label>
+            <label class="field">
+              <span>Tools (comma-separated)</span>
+              <input type="text" name="skillsTools" />
+            </label>
+            <label class="field field-full">
+              <span>Key Strengths (comma-separated)</span>
+              <input type="text" name="strengths" />
+            </label>
+            <label class="field field-full">
+              <span>Certifications &amp; Activities (one per line)</span>
+              <textarea name="certifications" rows="4"></textarea>
+            </label>
+          </div>
+        </div>
+
+        <div class="form-section" id="projectsFormSection">
+          <div class="form-section-header">
+            <h3>Projects</h3>
+            <button type="button" class="btn btn-ghost btn-sm" id="addProjectRowBtn">+ Add Project</button>
+          </div>
+          <div id="projectRowsContainer" class="project-rows"></div>
+        </div>
+
+        <div class="modal-footer">
+          <button type="button" class="btn btn-danger-ghost" id="resetDefaultBtn">Reset to Default</button>
+          <div class="modal-footer-right">
+            <button type="button" class="btn btn-ghost" id="cancelEditBtn">Cancel</button>
+            <button type="submit" class="btn btn-primary">Save Profile</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast notification -->
+  <div class="toast no-print" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
