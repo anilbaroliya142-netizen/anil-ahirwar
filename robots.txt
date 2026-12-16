@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://anilbaroliya142-netizen.github.io/anil-ahirwar/sitemap.xml
